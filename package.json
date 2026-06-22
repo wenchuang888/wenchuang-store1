@@ -1,0 +1,8 @@
+﻿{
+  "name": "wenchuang-store",
+  "version": "1.0.0",
+  "description": "巷往文创 - 自助下单系统",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
